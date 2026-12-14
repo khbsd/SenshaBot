@@ -19,6 +19,7 @@ class TemperatureConverter:
         return (f - 32) / 1.8
 
     async def on_message(self, message: discord.Message):
+
         # allowed_channel = 1541891962955894835 #senshabot fork test 2
         # if message.channel.id != allowed_channel:
         #    return
