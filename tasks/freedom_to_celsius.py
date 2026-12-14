@@ -20,9 +20,9 @@ class TemperatureConverter:
 
     async def on_message(self, message: discord.Message):
 
-        # allowed_channel = 1541891962955894835 #senshabot fork test 2
-        # if message.channel.id != allowed_channel:
-        #    return
+        # allowed_channel =   # senshabot fork test 2
+        if message.channel.id != 1541891962955894835:
+            return
 
         # matches various ways to type temperature (21C, 21 C, 21°C. 21 ° C. -3.5C) and comma versions
         TEMP_REGEX = re.compile(
