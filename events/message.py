@@ -92,7 +92,7 @@ class MessageEvent(EventHandler):
                 )
                 return
 
-            if slurs(["cunt"]).check(message.content):
+            if slurs(["cunt"]).check(message.content) and not message.content.lower().contains("cunty"):
                 await message.reply("oi mate you better hope youre australian!!!")
                 return
             # for temperature conversion
